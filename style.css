@@ -1,0 +1,28 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  text-align: center;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+.result {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  display: inline-block;
+}
+
